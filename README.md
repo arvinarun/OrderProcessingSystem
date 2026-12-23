@@ -46,5 +46,3 @@ Features and documentation will be updated as development progresses.
 ## Author
 
 Arvin Arun Roy
-
-[GitHub Profile](https://github.com/arvinarun)
