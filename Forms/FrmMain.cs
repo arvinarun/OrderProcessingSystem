@@ -58,5 +58,15 @@ namespace OrderProcessingSystem.Forms
 
             orderForm.Show();
         }
+
+        private void viewOrderToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmViewOrders viewOrdersForm = new FrmViewOrders();
+
+            viewOrdersForm.MdiParent = this;
+            viewOrdersForm.WindowState = FormWindowState.Maximized;
+
+            viewOrdersForm.Show();
+        }
     }
 }

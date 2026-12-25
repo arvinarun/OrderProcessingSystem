@@ -96,7 +96,7 @@
             // manageItemsToolStripMenuItem
             // 
             this.manageItemsToolStripMenuItem.Name = "manageItemsToolStripMenuItem";
-            this.manageItemsToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.manageItemsToolStripMenuItem.Size = new System.Drawing.Size(186, 26);
             this.manageItemsToolStripMenuItem.Text = "Manage Items";
             this.manageItemsToolStripMenuItem.Click += new System.EventHandler(this.manageItemsToolStripMenuItem_Click);
             // 
@@ -121,6 +121,7 @@
             this.viewOrderToolStripMenuItem.Name = "viewOrderToolStripMenuItem";
             this.viewOrderToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.viewOrderToolStripMenuItem.Text = "View Order";
+            this.viewOrderToolStripMenuItem.Click += new System.EventHandler(this.viewOrderToolStripMenuItem_Click);
             // 
             // reportsToolStripMenuItem
             // 
