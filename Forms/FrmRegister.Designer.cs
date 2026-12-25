@@ -66,7 +66,7 @@
             // txtUsername
             // 
             this.txtUsername.Location = new System.Drawing.Point(303, 89);
-            this.txtUsername.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtUsername.Margin = new System.Windows.Forms.Padding(4);
             this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(240, 22);
             this.txtUsername.TabIndex = 4;
@@ -85,7 +85,7 @@
             // txtEmail
             // 
             this.txtEmail.Location = new System.Drawing.Point(303, 137);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(4);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(240, 22);
             this.txtEmail.TabIndex = 6;
@@ -104,7 +104,7 @@
             // txtPassword
             // 
             this.txtPassword.Location = new System.Drawing.Point(303, 185);
-            this.txtPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(4);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(240, 22);
             this.txtPassword.TabIndex = 8;
@@ -124,7 +124,7 @@
             // txtConfirmPassword
             // 
             this.txtConfirmPassword.Location = new System.Drawing.Point(303, 234);
-            this.txtConfirmPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtConfirmPassword.Margin = new System.Windows.Forms.Padding(4);
             this.txtConfirmPassword.Name = "txtConfirmPassword";
             this.txtConfirmPassword.Size = new System.Drawing.Size(240, 22);
             this.txtConfirmPassword.TabIndex = 10;
@@ -133,7 +133,7 @@
             // btnRegister
             // 
             this.btnRegister.Location = new System.Drawing.Point(515, 288);
-            this.btnRegister.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnRegister.Margin = new System.Windows.Forms.Padding(4);
             this.btnRegister.Name = "btnRegister";
             this.btnRegister.Size = new System.Drawing.Size(80, 43);
             this.btnRegister.TabIndex = 11;
@@ -144,7 +144,7 @@
             // btnBack
             // 
             this.btnBack.Location = new System.Drawing.Point(403, 288);
-            this.btnBack.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnBack.Margin = new System.Windows.Forms.Padding(4);
             this.btnBack.Name = "btnBack";
             this.btnBack.Size = new System.Drawing.Size(80, 43);
             this.btnBack.TabIndex = 12;
@@ -169,11 +169,12 @@
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.lblUsername);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.MaximizeBox = false;
             this.Name = "FrmRegister";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "User Registration";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.ResumeLayout(false);
             this.PerformLayout();
 

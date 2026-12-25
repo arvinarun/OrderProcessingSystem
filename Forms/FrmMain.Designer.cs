@@ -112,16 +112,16 @@
             // createOrderToolStripMenuItem
             // 
             this.createOrderToolStripMenuItem.Name = "createOrderToolStripMenuItem";
-            this.createOrderToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.createOrderToolStripMenuItem.Size = new System.Drawing.Size(177, 26);
             this.createOrderToolStripMenuItem.Text = "Create Order";
             this.createOrderToolStripMenuItem.Click += new System.EventHandler(this.mnuCreateOrder_Click);
             // 
             // viewOrderToolStripMenuItem
             // 
             this.viewOrderToolStripMenuItem.Name = "viewOrderToolStripMenuItem";
-            this.viewOrderToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.viewOrderToolStripMenuItem.Size = new System.Drawing.Size(177, 26);
             this.viewOrderToolStripMenuItem.Text = "View Order";
-            this.viewOrderToolStripMenuItem.Click += new System.EventHandler(this.viewOrderToolStripMenuItem_Click);
+            this.viewOrderToolStripMenuItem.Click += new System.EventHandler(this.mnuViewOrder_Click);
             // 
             // reportsToolStripMenuItem
             // 
@@ -136,20 +136,23 @@
             // orderInformationToolStripMenuItem
             // 
             this.orderInformationToolStripMenuItem.Name = "orderInformationToolStripMenuItem";
-            this.orderInformationToolStripMenuItem.Size = new System.Drawing.Size(212, 26);
+            this.orderInformationToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.orderInformationToolStripMenuItem.Text = "Order Information";
+            this.orderInformationToolStripMenuItem.Click += new System.EventHandler(this.mnuOrderReport_Click);
             // 
             // itemDetailsToolStripMenuItem
             // 
             this.itemDetailsToolStripMenuItem.Name = "itemDetailsToolStripMenuItem";
-            this.itemDetailsToolStripMenuItem.Size = new System.Drawing.Size(212, 26);
+            this.itemDetailsToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.itemDetailsToolStripMenuItem.Text = "Item Details";
+            this.itemDetailsToolStripMenuItem.Click += new System.EventHandler(this.mnuItemDetails_Click);
             // 
             // customerBillToolStripMenuItem
             // 
             this.customerBillToolStripMenuItem.Name = "customerBillToolStripMenuItem";
-            this.customerBillToolStripMenuItem.Size = new System.Drawing.Size(212, 26);
+            this.customerBillToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.customerBillToolStripMenuItem.Text = "Customer Bill";
+            this.customerBillToolStripMenuItem.Click += new System.EventHandler(this.mnuCustomerBill_Click);
             // 
             // statusMain
             // 

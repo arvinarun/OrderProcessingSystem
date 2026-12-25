@@ -307,6 +307,7 @@
             this.Controls.Add(this.lblTitle);
             this.Name = "FrmOrderManagement";
             this.Text = "Create Order";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrderDetails)).EndInit();
             this.ResumeLayout(false);

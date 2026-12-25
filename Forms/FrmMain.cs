@@ -1,5 +1,4 @@
-﻿
-using System;
+﻿using System;
 using System.Windows.Forms;
 
 namespace OrderProcessingSystem.Forms
@@ -41,11 +40,14 @@ namespace OrderProcessingSystem.Forms
             }
         }
 
-        private void manageItemsToolStripMenuItem_Click(object sender, EventArgs e)
+        private void manageItemsToolStripMenuItem_Click(
+            object sender, EventArgs e)
         {
             FrmItemManagement itemForm = new FrmItemManagement();
 
             itemForm.MdiParent = this;
+            itemForm.WindowState = FormWindowState.Maximized;
+
             itemForm.Show();
         }
 
@@ -59,7 +61,8 @@ namespace OrderProcessingSystem.Forms
             orderForm.Show();
         }
 
-        private void viewOrderToolStripMenuItem_Click(object sender, EventArgs e)
+        private void mnuViewOrder_Click(
+            object sender, EventArgs e)
         {
             FrmViewOrders viewOrdersForm = new FrmViewOrders();
 
@@ -67,6 +70,36 @@ namespace OrderProcessingSystem.Forms
             viewOrdersForm.WindowState = FormWindowState.Maximized;
 
             viewOrdersForm.Show();
+        }
+
+        private void mnuItemDetails_Click(object sender, EventArgs e)
+        {
+            FrmItemReport itemReportForm = new FrmItemReport();
+
+            itemReportForm.MdiParent = this;
+            itemReportForm.WindowState = FormWindowState.Maximized;
+
+            itemReportForm.Show();
+        }
+
+        private void mnuOrderReport_Click(object sender, EventArgs e)
+        {
+            FrmOrderReport orderReportForm = new FrmOrderReport();
+
+            orderReportForm.MdiParent = this;
+            orderReportForm.WindowState = FormWindowState.Maximized;
+
+            orderReportForm.Show();
+        }
+
+        private void mnuCustomerBill_Click(object sender, EventArgs e)
+        {
+            FrmCustomerBill customerBillForm = new FrmCustomerBill();
+
+            customerBillForm.MdiParent = this;
+            customerBillForm.WindowState = FormWindowState.Maximized;
+
+            customerBillForm.Show();
         }
     }
 }
