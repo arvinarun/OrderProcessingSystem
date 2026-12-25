@@ -48,5 +48,15 @@ namespace OrderProcessingSystem.Forms
             itemForm.MdiParent = this;
             itemForm.Show();
         }
+
+        private void mnuCreateOrder_Click(object sender, EventArgs e)
+        {
+            FrmOrderManagement orderForm = new FrmOrderManagement();
+
+            orderForm.MdiParent = this;
+            orderForm.WindowState = FormWindowState.Maximized;
+
+            orderForm.Show();
+        }
     }
 }

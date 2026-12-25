@@ -77,20 +77,13 @@ namespace OrderProcessingSystem.Forms
 
         private void btnSave_Click(object sender, EventArgs e)
         {
-            string itemCode = txtItemCode.Text.Trim();
             string itemName = txtItemName.Text.Trim();
             decimal unitPrice = nudUnitPrice.Value;
 
-            if (itemCode == "" || itemName == "")
+            if (itemName == "" || itemName.Length > 100)
             {
-                MessageBox.Show("Please enter the item code and item name.");
-                return;
-            }
-
-            if (itemCode.Length > 20 || itemName.Length > 100)
-            {
-                MessageBox.Show(
-                    "Item code must not exceed 20 characters, and item name must not exceed 100 characters.");
+                MessageBox.Show("Please enter an item name of 1 to 100 characters.");
+                txtItemName.Focus();
                 return;
             }
 
@@ -102,6 +95,8 @@ namespace OrderProcessingSystem.Forms
                 return;
             }
 
+            string itemCode;
+
             try
             {
                 using (SqlConnection connection =
@@ -109,17 +104,13 @@ namespace OrderProcessingSystem.Forms
                 {
                     connection.Open();
 
-                    string query = @"INSERT INTO dbo.Items
-                                     (ItemCode, ItemName, UnitPrice)
-                                     VALUES
-                                     (@ItemCode, @ItemName, @UnitPrice)";
+                    string query = @"INSERT INTO dbo.Items (ItemName, UnitPrice)
+                             OUTPUT INSERTED.ItemCode
+                             VALUES (@ItemName, @UnitPrice)";
 
                     using (SqlCommand command =
                         new SqlCommand(query, connection))
                     {
-                        command.Parameters.Add(
-                            "@ItemCode", SqlDbType.NVarChar, 20).Value = itemCode;
-
                         command.Parameters.Add(
                             "@ItemName", SqlDbType.NVarChar, 100).Value = itemName;
 
@@ -130,42 +121,27 @@ namespace OrderProcessingSystem.Forms
                         priceParameter.Scale = 2;
                         priceParameter.Value = unitPrice;
 
-                        command.ExecuteNonQuery();
+                        itemCode = Convert.ToString(command.ExecuteScalar());
                     }
                 }
-            }
-            catch (SqlException ex)
-            {
-                if (ex.Number == 2627 || ex.Number == 2601)
-                {
-                    MessageBox.Show(
-                        "This item code already exists. Please use a different code.");
-                    txtItemCode.Focus();
-                }
-                else
-                {
-                    MessageBox.Show(
-                        "Unable to save the item. Check your database connection.");
-                }
-
-                return;
             }
             catch (Exception)
             {
                 MessageBox.Show(
-                    "An unexpected error occurred while saving the item.");
+                    "Unable to save the item. Check your database connection.");
                 return;
             }
 
+            ClearFields();
+            txtItemCode.Text = itemCode;
+            txtSearch.Clear();
+            LoadItems();
+
             MessageBox.Show(
-                "Item saved successfully!",
+                "Item saved successfully!\nItem Code: " + itemCode,
                 "Success",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Information);
-
-            ClearFields();
-            txtSearch.Clear();
-            LoadItems();
         }
 
         private void btnClear_Click(object sender, EventArgs e)

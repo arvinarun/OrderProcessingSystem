@@ -96,7 +96,7 @@
             // manageItemsToolStripMenuItem
             // 
             this.manageItemsToolStripMenuItem.Name = "manageItemsToolStripMenuItem";
-            this.manageItemsToolStripMenuItem.Size = new System.Drawing.Size(186, 26);
+            this.manageItemsToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.manageItemsToolStripMenuItem.Text = "Manage Items";
             this.manageItemsToolStripMenuItem.Click += new System.EventHandler(this.manageItemsToolStripMenuItem_Click);
             // 
@@ -112,13 +112,14 @@
             // createOrderToolStripMenuItem
             // 
             this.createOrderToolStripMenuItem.Name = "createOrderToolStripMenuItem";
-            this.createOrderToolStripMenuItem.Size = new System.Drawing.Size(177, 26);
+            this.createOrderToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.createOrderToolStripMenuItem.Text = "Create Order";
+            this.createOrderToolStripMenuItem.Click += new System.EventHandler(this.mnuCreateOrder_Click);
             // 
             // viewOrderToolStripMenuItem
             // 
             this.viewOrderToolStripMenuItem.Name = "viewOrderToolStripMenuItem";
-            this.viewOrderToolStripMenuItem.Size = new System.Drawing.Size(177, 26);
+            this.viewOrderToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.viewOrderToolStripMenuItem.Text = "View Order";
             // 
             // reportsToolStripMenuItem
@@ -164,7 +165,7 @@
             // lblLoggedInUser
             // 
             this.lblLoggedInUser.Name = "lblLoggedInUser";
-            this.lblLoggedInUser.Size = new System.Drawing.Size(735, 20);
+            this.lblLoggedInUser.Size = new System.Drawing.Size(886, 20);
             this.lblLoggedInUser.Spring = true;
             this.lblLoggedInUser.Text = "Logged In:";
             this.lblLoggedInUser.TextAlign = System.Drawing.ContentAlignment.BottomLeft;

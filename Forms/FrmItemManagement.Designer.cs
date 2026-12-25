@@ -60,8 +60,10 @@
             this.txtItemCode.Location = new System.Drawing.Point(257, 85);
             this.txtItemCode.MaxLength = 20;
             this.txtItemCode.Name = "txtItemCode";
+            this.txtItemCode.ReadOnly = true;
             this.txtItemCode.Size = new System.Drawing.Size(198, 22);
             this.txtItemCode.TabIndex = 1;
+            this.txtItemCode.TabStop = false;
             // 
             // lblItemName
             // 
@@ -145,7 +147,7 @@
             this.dgvItems.RowHeadersWidth = 51;
             this.dgvItems.RowTemplate.Height = 24;
             this.dgvItems.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvItems.Size = new System.Drawing.Size(877, 178);
+            this.dgvItems.Size = new System.Drawing.Size(877, 227);
             this.dgvItems.TabIndex = 8;
             // 
             // lblTitle
@@ -192,7 +194,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(901, 473);
+            this.ClientSize = new System.Drawing.Size(901, 522);
             this.Controls.Add(this.btnSearch);
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.lblSearch);
